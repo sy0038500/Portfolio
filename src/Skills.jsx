@@ -46,7 +46,7 @@ const achievements = [
 const certifications = [
   {
     date: "2026.12",
-    title: "웹디자인개발기능사 취득",
+    title: "웹디자인개발기능사",
     area: "web",
   },
   {
