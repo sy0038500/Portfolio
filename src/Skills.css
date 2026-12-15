@@ -173,8 +173,8 @@
   minmax(0, 155px);
 
   grid-template-areas: 
-  "engineer ."
-  "web gtqi"
+  "web ."
+  "engineer gtqi"
   "toeic gtq";
 
   column-gap: 99px;
